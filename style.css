@@ -1,0 +1,105 @@
+*, html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  transition: background 0.7s ease-in-out;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Judul */
+.title {
+  font-weight: 600;
+  font-size: 44px;
+  padding: 14px;
+  color: #222;
+  text-align: center;
+}
+
+/* Container utama */
+.cointainer {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Box pembungkus lingkaran */
+.box {
+  width: 80%;
+  max-width: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  background-color: aliceblue;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Lingkaran warna */
+.circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.circle:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Warna-warna */
+.red {
+  background-color: rgba(255, 68, 0, 0.85);
+}
+
+.blue {
+  background-color: rgba(55, 0, 255, 0.85);
+}
+
+.green {
+  background-color: greenyellow;
+}
+
+.black {
+  background-color: black;
+}
+
+.purple {
+  background-color: purple;
+}
+
+.orange {
+  background-color: orange;
+}
+
+.gradient {
+  background: linear-gradient(45deg, #ff8a00, #e52e71);
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  .title {
+    font-size: 28px;
+  }
+
+  .circle {
+    width: 50px;
+    height: 50px;
+  }
+
+  .box {
+    gap: 15px;
+    padding: 16px;
+  }
+}
